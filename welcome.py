@@ -8,6 +8,9 @@ def introduction_task () :
 def add_numbers (a , b ) :
     return a + b
 # Task : Use the function with example values
+
+num0 = 0
+num_0_1 = 23
 num1 = 5
 num2 = 7
 result = add_numbers ( num1 , num2 )
