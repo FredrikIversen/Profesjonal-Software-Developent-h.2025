@@ -12,6 +12,12 @@ def add_numbers (a , b ) :
 voice_value = 32
 image_value = 42
 movement_value = 23 
+#Make a function here to be used, i would be amacing, tha following values are 
+maraton = 42.1
+timer = 7200
+speed = 21
+
+
 num1 = 5
 num2 = 7
 result = add_numbers ( num1 , num2 )
